@@ -1,0 +1,6 @@
+# Raw data is fetched, not committed (see README -> Data)
+data/result_combined.csv
+data/goals_combined.csv
+data/refandstadium_combined.csv
+data/epl_results.csv
+data/epl_goals_2015_2023.csv
